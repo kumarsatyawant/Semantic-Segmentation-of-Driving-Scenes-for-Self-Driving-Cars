@@ -7,12 +7,30 @@
 
 Networks:
 ------- 
-![Network](figures/1_DeconvNet.jpg)  
-Fig. 1. The schematic representation of the DeconvNet design. The Image source is taken from [Learning Deconvolution Network for Semantic Segmentation](https://openaccess.thecvf.com/content_iccv_2015/html/Noh_Learning_Deconvolution_Network_ICCV_2015_paper.html).
+<figure style="margin:0">
+  <img src="figures/1_DeconvNet.jpg"
+       alt="Schematic representation of the DeconvNet design"
+       style="display:block; width:100%; height:auto;" />
+  <figcaption style="text-align:center; margin-top:0.5em;">
+    Fig. 1. The schematic representation of the DeconvNet design. The Image source is taken from
+    <a href="https://openaccess.thecvf.com/content_iccv_2015/html/Noh_Learning_Deconvolution_Network_ICCV_2015_paper.html" target="_blank" rel="noopener noreferrer">
+      Learning Deconvolution Network for Semantic Segmentation
+    </a>.
+  </figcaption>
+</figure>
 
-![Network](figures/2_UNet.png)  
-Fig. 2. The schematic representation of the U-Net design. The Image source is taken from [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://link.springer.com/chapter/10.1007/978-3-319-24574-4_28).
 
+<figure style="margin:0">
+  <img src="figures/2_UNet.png"
+       alt="Schematic representation of the U-Net design"
+       style="display:block; width:100%; height:auto;" />
+  <figcaption style="text-align:center; margin-top:0.5em;">
+    Fig. 2. The schematic representation of the U-Net design. The Image source is taken from
+    <a href="https://link.springer.com/chapter/10.1007/978-3-319-24574-4_28" target="_blank" rel="noopener noreferrer">
+      U-Net: Convolutional Networks for Biomedical Image Segmentation
+    </a>.
+  </figcaption>
+</figure>
 
 Results:
 -------- 
@@ -25,17 +43,24 @@ Quantitative result of the models on validation dataset:
 |      U-Net      |       93.20        |
 
 
-![Results](figures/4_DeconvNet_Pixel_Acc.jpg)
-Fig. 3. The plot for pixel accuracy for the DeconvNet model on the validation dataset.
-
-![Results](figures/5_UNet_Pixel_Acc.jpg)
-Fig. 4. The plot for pixel accuracy for the U-Net model on the validation dataset.
-
-
-![Results](figures/3_Prediction_Results.jpg)
-Fig. 5. The qualitative prediction results of the DeconvNet and the U-Net models on the test dataset.
+<p align="center">
+  <img src="figures/4_DeconvNet_Pixel_Acc.jpg" width="700" alt="Pixel accuracy" /><br/>
+  Fig. 3. The plot for pixel accuracy for the DeconvNet model on the validation dataset.
+</p>
 
 
+<p align="center">
+  <img src="figures/5_UNet_Pixel_Acc.jpg" width="700" alt="Pixel accuracy" /><br/>
+  Fig. 4. The plot for pixel accuracy for the U-Net model on the validation dataset.
+</p>
 
+
+
+<figure style="margin:0">
+  <img src="figures/3_Prediction_Results.jpg"
+       alt="The qualitative prediction results"
+       style="display:block; width:100%; height:auto;" />
+  <figcaption style="text-align:center;">Fig. 5. The qualitative prediction results of the DeconvNet and the U-Net models on the test dataset.</figcaption>
+</figure>
 
 
