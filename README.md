@@ -1,6 +1,6 @@
 #  Semantic Segmentation of Driving Scenes for Self Driving Cars
 
-- We built and tested DeConvNet and U-Net networks for semantic segmentation of driving scene images for autonomous driving cars. 
+- We built and tested DeconvNet and U-Net networks for semantic segmentation of driving scene images for autonomous driving cars. 
 
 - We have used subset of images from [Lyft Udacity Challenge dataset](https://www.kaggle.com/datasets/kumaresanmanickavelu/lyft-udacity-challenge) for training, validation and the testing purposes.
 
